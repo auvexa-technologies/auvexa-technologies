@@ -1,7 +1,11 @@
 
 <div align="center">
 
-<img src="./auvexa-logo.png" width="420" alt="Auvexa Technologies Logo" />
+<img
+  src="https://raw.githubusercontent.com/auvexa-technologies/auvexa-technologies-website/main/src/assets/auvexa-logo.png"
+  width="250"
+  alt="Auvexa Technologies Logo"
+/>
 
 # AUVEXA TECHNOLOGIES
 
