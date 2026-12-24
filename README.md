@@ -8,7 +8,7 @@
 />
 
 # AUVEXA TECHNOLOGIES
-https://share.google/2wQEuK5ZSsuEt0F1n
+
 ### Building Modern, Scalable and Impactful Digital Solutions
 
 We transform ideas into reliable digital experiences that help businesses grow.
@@ -63,6 +63,7 @@ Personal AI assistant concept for daily planning, goals, study planning, and exp
 
 ### 🏥 Auvexa Hospital ERP
 A hospital management ERP product designed to streamline hospital operations and workflows.
+https://share.google/2wQEuK5ZSsuEt0F1n
 
 **Status:** In Development
 
